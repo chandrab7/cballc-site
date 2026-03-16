@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CBA LLC — Chandra Balasubramanian</title>
+<meta name="description" content="CBA LLC — Advisory at the intersection of payments, distributed ledger technology, AI, and cybersecurity. Founded by Chandra Balasubramanian, co-founder of CardinalCommerce (acquired by Visa).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Animated background canvas -->
+<canvas id="network-canvas"></canvas>
+
+<!-- Navigation -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-hash">#</span>CBA<span class="logo-dim">.llc</span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#pillars">Expertise</a>
+      <a href="#patents">Patents</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#timeline">Journey</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about">About</a>
+  <a href="#pillars">Expertise</a>
+  <a href="#patents">Patents</a>
+  <a href="#ventures">Ventures</a>
+  <a href="#timeline">Journey</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- S1: Hero -->
+<section id="hero" class="section hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      <span class="badge-text mono">ADVISORY &amp; TECHNOLOGY</span>
+    </div>
+    <h1 class="hero-name">
+      <span class="hero-line hero-line-1">Chandra</span>
+      <span class="hero-line hero-line-2">Balasubramanian</span>
+    </h1>
+    <p class="hero-tagline">Building the infrastructure where <em>payments</em>, <em>distributed ledgers</em>, and <em>artificial intelligence</em> converge.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="stat-value mono">50+</span>
+        <span class="stat-label">Global Patents</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-value mono">$300M</span>
+        <span class="stat-label">Exit to Visa</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-value mono">200+</span>
+        <span class="stat-label">Countries Served</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-value mono">25+</span>
+        <span class="stat-label">Years in Fintech</span>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">
+        <span>Get in Touch</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+      <a href="#pillars" class="btn btn-ghost">
+        <span>Explore Expertise</span>
+      </a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span class="mono">SCROLL</span>
+  </div>
+</section>
+
+<!-- S2: About -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-label mono"><span class="label-index">01</span> About</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="section-title">Architect of global<br>payment infrastructure</h2>
+        <p class="about-lead">Co-founded <strong>CardinalCommerce</strong> in 1999 and built it into the world's largest payment authentication platform — processing transactions across <strong>200+ countries</strong>, <strong>6 continents</strong>, and <strong>180+ currencies</strong>.</p>
+        <p>After the $300M acquisition by Visa in 2017, continued leading technology, operations, and cybersecurity. Now building the next generation of payment rails — where stablecoin settlement, AI compliance engines, and distributed ledger technology replace the legacy infrastructure I spent two decades mastering.</p>
+        <div class="about-roles">
+          <div class="role-chip">
+            <i class="fas fa-microchip"></i>
+            <span>Technologist</span>
+          </div>
+          <div class="role-chip">
+            <i class="fas fa-shield-halved"></i>
+            <span>Security Architect</span>
+          </div>
+          <div class="role-chip">
+            <i class="fas fa-cubes"></i>
+            <span>DLT Builder</span>
+          </div>
+          <div class="role-chip">
+            <i class="fas fa-brain"></i>
+            <span>AI Innovator</span>
+          </div>
+          <div class="role-chip">
+            <i class="fas fa-rocket"></i>
+            <span>Founder</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title mono">profile.json</span>
+          </div>
+          <div class="terminal-body mono">
+            <pre>{
+  <span class="json-key">"name"</span>: <span class="json-str">"Chandra Balasubramanian"</span>,
+  <span class="json-key">"entity"</span>: <span class="json-str">"CBA LLC"</span>,
+  <span class="json-key">"focus"</span>: [
+    <span class="json-str">"Payment Infrastructure"</span>,
+    <span class="json-str">"Distributed Ledger Tech"</span>,
+    <span class="json-str">"Artificial Intelligence"</span>,
+    <span class="json-str">"Cybersecurity"</span>
+  ],
+  <span class="json-key">"patents"</span>: <span class="json-num">50</span>,
+  <span class="json-key">"exits"</span>: [{
+    <span class="json-key">"company"</span>: <span class="json-str">"CardinalCommerce"</span>,
+    <span class="json-key">"acquirer"</span>: <span class="json-str">"Visa Inc."</span>,
+    <span class="json-key">"value"</span>: <span class="json-str">"$300M"</span>,
+    <span class="json-key">"year"</span>: <span class="json-num">2017</span>
+  }],
+  <span class="json-key">"status"</span>: <span class="json-str">"building"</span>
+}</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3: Expertise Pillars -->
+<section id="pillars" class="section">
+  <div class="container">
+    <div class="section-label mono"><span class="label-index">02</span> Expertise</div>
+    <h2 class="section-title center">Four pillars of<br>deep domain expertise</h2>
+    <div class="pillars-grid">
+
+      <div class="pillar-card" data-pillar="payments">
+        <div class="pillar-icon">
+          <div class="pillar-icon-ring"></div>
+          <i class="fas fa-credit-card"></i>
+        </div>
+        <h3>Payments &amp; Authentication</h3>
+        <p>Built the world's largest 3-D Secure payment authentication network. Pioneer of card-not-present transaction security, EMVCo technical associate, and architect of systems processing billions in transaction volume.</p>
+        <div class="pillar-tags mono">
+          <span>3-D Secure</span>
+          <span>EMVCo</span>
+          <span>CNP Auth</span>
+          <span>Tokenization</span>
+        </div>
+      </div>
+
+      <div class="pillar-card" data-pillar="dlt">
+        <div class="pillar-icon">
+          <div class="pillar-icon-ring"></div>
+          <i class="fas fa-cubes"></i>
+        </div>
+        <h3>Distributed Ledger Technology</h3>
+        <p>Designing and building production DLT infrastructure on Hedera Hashgraph. USDC stablecoin settlement rails, EVM-native smart contracts, and T+0 real-time clearing systems for healthcare payments.</p>
+        <div class="pillar-tags mono">
+          <span>Hedera</span>
+          <span>USDC</span>
+          <span>Smart Contracts</span>
+          <span>T+0 Settlement</span>
+        </div>
+      </div>
+
+      <div class="pillar-card" data-pillar="ai">
+        <div class="pillar-icon">
+          <div class="pillar-icon-ring"></div>
+          <i class="fas fa-brain"></i>
+        </div>
+        <h3>Artificial Intelligence</h3>
+        <p>AI-driven compliance engines for healthcare (FHIR, CPT/ICD auto-coding), real-time fraud scoring, intelligent transaction routing, and automated substantiation for HSA/FSA payments.</p>
+        <div class="pillar-tags mono">
+          <span>FHIR Compliance</span>
+          <span>Fraud Scoring</span>
+          <span>Auto-coding</span>
+          <span>ML Routing</span>
+        </div>
+      </div>
+
+      <div class="pillar-card" data-pillar="security">
+        <div class="pillar-icon">
+          <div class="pillar-icon-ring"></div>
+          <i class="fas fa-shield-halved"></i>
+        </div>
+        <h3>Cybersecurity</h3>
+        <p>Led cybersecurity operations for Visa's CardinalCommerce division. Deep expertise in payment data encryption, identity authentication, risk-based decisioning, and secure order management systems.</p>
+        <div class="pillar-tags mono">
+          <span>Encryption</span>
+          <span>Identity Auth</span>
+          <span>Risk Scoring</span>
+          <span>PCI DSS</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- S4: Patents & Innovation -->
+<section id="patents" class="section">
+  <div class="container">
+    <div class="section-label mono"><span class="label-index">03</span> Innovation</div>
+    <h2 class="section-title">50+ patents across<br>payment technology</h2>
+    <p class="section-subtitle">A portfolio spanning payment authentication, mobile commerce, identity verification, secure encryption, and intelligent routing — protecting foundational innovations in digital payments.</p>
+
+    <div class="patents-showcase">
+      <div class="patent-card">
+        <div class="patent-number mono">US 7,051,002 B2</div>
+        <div class="patent-title">Universal Merchant Platform for Payment Authentication</div>
+        <div class="patent-meta mono">
+          <span><i class="fas fa-calendar"></i> 2006</span>
+          <span><i class="fas fa-flag"></i> USPTO</span>
+        </div>
+      </div>
+      <div class="patent-card">
+        <div class="patent-number mono">US 7,606,771 B2</div>
+        <div class="patent-title">Dynamic Number Authentication for Credit/Debit Cards</div>
+        <div class="patent-meta mono">
+          <span><i class="fas fa-calendar"></i> 2009</span>
+          <span><i class="fas fa-flag"></i> USPTO</span>
+        </div>
+      </div>
+      <div class="patent-card">
+        <div class="patent-number mono">US 7,877,296 B2</div>
+        <div class="patent-title">Extending Payment Architectures to Mobile Commerce via Text</div>
+        <div class="patent-meta mono">
+          <span><i class="fas fa-calendar"></i> 2011</span>
+          <span><i class="fas fa-flag"></i> USPTO</span>
+        </div>
+      </div>
+      <div class="patent-card">
+        <div class="patent-number mono">US 8,676,694 B2</div>
+        <div class="patent-title">Secure and Efficient Payment Processing System</div>
+        <div class="patent-meta mono">
+          <span><i class="fas fa-calendar"></i> 2014</span>
+          <span><i class="fas fa-flag"></i> USPTO</span>
+        </div>
+      </div>
+      <div class="patent-card">
+        <div class="patent-number mono">EP 1,552,447 B1</div>
+        <div class="patent-title">Universal Merchant Platform — European Grant</div>
+        <div class="patent-meta mono">
+          <span><i class="fas fa-calendar"></i> 2017</span>
+          <span><i class="fas fa-flag"></i> EPO</span>
+        </div>
+      </div>
+      <div class="patent-card">
+        <div class="patent-number mono">CA 2,402,382 A1</div>
+        <div class="patent-title">Centralized Identity Authentication for Communication Networks</div>
+        <div class="patent-meta mono">
+          <span><i class="fas fa-calendar"></i> 2001</span>
+          <span><i class="fas fa-flag"></i> CIPO</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="patents-domains">
+      <h3 class="mono">Patent Domains</h3>
+      <div class="domain-bars">
+        <div class="domain-bar">
+          <span class="domain-name">Payment Authentication</span>
+          <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+          <span class="domain-count mono">18+</span>
+        </div>
+        <div class="domain-bar">
+          <span class="domain-name">Mobile Commerce</span>
+          <div class="bar-track"><div class="bar-fill" style="width:55%"></div></div>
+          <span class="domain-count mono">10+</span>
+        </div>
+        <div class="domain-bar">
+          <span class="domain-name">Identity & Encryption</span>
+          <div class="bar-track"><div class="bar-fill" style="width:45%"></div></div>
+          <span class="domain-count mono">8+</span>
+        </div>
+        <div class="domain-bar">
+          <span class="domain-name">Transaction Routing</span>
+          <div class="bar-track"><div class="bar-fill" style="width:35%"></div></div>
+          <span class="domain-count mono">7+</span>
+        </div>
+        <div class="domain-bar">
+          <span class="domain-name">Fraud Prevention</span>
+          <div class="bar-track"><div class="bar-fill" style="width:30%"></div></div>
+          <span class="domain-count mono">5+</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S5: Ventures -->
+<section id="ventures" class="section">
+  <div class="container">
+    <div class="section-label mono"><span class="label-index">04</span> Ventures</div>
+    <h2 class="section-title">From founding to exit<br>and building again</h2>
+
+    <div class="ventures-grid">
+
+      <div class="venture-card venture-featured">
+        <div class="venture-status mono">
+          <span class="status-dot acquired"></span> ACQUIRED BY VISA — 2017
+        </div>
+        <h3>CardinalCommerce</h3>
+        <p class="venture-role mono">Co-Founder, EVP & CTO</p>
+        <p>Co-founded in 1999. Built it into the world's largest payment authentication platform — operating across 200+ countries, 6 continents, 180+ currencies. Acquired by Visa for $300M in February 2017.</p>
+        <div class="venture-metrics">
+          <div class="vm"><span class="vm-val mono">$300M</span><span class="vm-label">Acquisition</span></div>
+          <div class="vm"><span class="vm-val mono">200+</span><span class="vm-label">Countries</span></div>
+          <div class="vm"><span class="vm-val mono">180+</span><span class="vm-label">Currencies</span></div>
+          <div class="vm"><span class="vm-val mono">18 yrs</span><span class="vm-label">Built Over</span></div>
+        </div>
+      </div>
+
+      <div class="venture-card">
+        <div class="venture-status mono">
+          <span class="status-dot active"></span> ACTIVE — BUILDING
+        </div>
+        <h3>Howlite</h3>
+        <p class="venture-role mono">CTO & Co-Founder</p>
+        <p>The Unaffiliated Payment Network. Intelligent routing of HSA/FSA payments with $0.15 flat fees, AI-driven FHIR compliance, and T+0 USDC settlement on Hedera Hashgraph.</p>
+        <div class="venture-metrics">
+          <div class="vm"><span class="vm-val mono">$200B+</span><span class="vm-label">Target Market</span></div>
+          <div class="vm"><span class="vm-val mono">70M+</span><span class="vm-label">Cardholders</span></div>
+          <div class="vm"><span class="vm-val mono">$0.15</span><span class="vm-label">Flat Fee</span></div>
+          <div class="vm"><span class="vm-val mono">T+0</span><span class="vm-label">Settlement</span></div>
+        </div>
+      </div>
+
+      <div class="venture-card">
+        <div class="venture-status mono">
+          <span class="status-dot active"></span> ACTIVE — INVESTING
+        </div>
+        <h3>Gammite Ventures</h3>
+        <p class="venture-role mono">Investment Team</p>
+        <p>Early-stage and growth equity firm. Portfolio includes investments in fintech, edtech, quantum AI, and SaaS. Notable prior exits: CardinalCommerce (Visa), Xoom (PayPal), Eventbrite (IPO).</p>
+        <div class="venture-metrics">
+          <div class="vm"><span class="vm-val mono">3</span><span class="vm-label">Major Exits</span></div>
+          <div class="vm"><span class="vm-val mono">Multi</span><span class="vm-label">Sector Focus</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- S6: Timeline -->
+<section id="timeline" class="section">
+  <div class="container">
+    <div class="section-label mono"><span class="label-index">05</span> Journey</div>
+    <h2 class="section-title">25+ years shaping<br>digital payments</h2>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <div class="timeline-item" data-year="1999">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year mono">1999</span>
+          <h3>CardinalCommerce Founded</h3>
+          <p>Co-founded CardinalCommerce in Mentor, Ohio with Tim Sherwin and Michael Keresman III. Vision: make every online transaction authenticated and secure.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-year="2003">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year mono">2003</span>
+          <h3>Universal Merchant Platform Patent Filed</h3>
+          <p>Filed foundational patent for the Universal Merchant Platform (Centinel) — the architecture that would become the backbone of global 3-D Secure authentication.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-year="2006">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year mono">2006</span>
+          <h3>Mobile Commerce Innovation</h3>
+          <p>Pioneered extending payment architectures to mobile commerce via text messaging — years ahead of the mobile payments wave.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-year="2015">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year mono">2015</span>
+          <h3>50+ Patents, Global Reach</h3>
+          <p>CardinalCommerce's IP portfolio surpasses 50 issued patents with 100+ pending. Platform operating in 200+ countries across 6 continents.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-year="2017">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year mono">2017</span>
+          <h3>Visa Acquires CardinalCommerce</h3>
+          <p>$300M acquisition by Visa. Continued as CTO leading technology, operations, and cybersecurity for the division.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-year="2022">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-year mono">2022+</span>
+          <h3>New Chapter: DLT, AI & Next-Gen Payments</h3>
+          <p>Launched CBA LLC. Joined Gammite Ventures investment team. Co-founded Howlite — applying lessons from two decades in payments to build the unaffiliated payment network on Hedera.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- S7: Contact -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-label mono"><span class="label-index">06</span> Contact</div>
+    <div class="contact-block">
+      <h2 class="section-title">Let's build the future<br>of payments together</h2>
+      <p class="contact-desc">Whether you're exploring payment infrastructure, DLT integration, AI-driven compliance, or looking for strategic advisory — let's connect.</p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/chandra-balasubramanian-a0392/" target="_blank" rel="noopener" class="contact-link">
+          <i class="fab fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="mailto:chandra@chandrab.com" class="contact-link">
+          <i class="fas fa-envelope"></i>
+          <span>Email</span>
+        </a>
+        <a href="https://deck.howlitecorp.com" target="_blank" rel="noopener" class="contact-link">
+          <i class="fas fa-presentation-screen"></i>
+          <span>Howlite Deck</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="mono">&copy; 2026 CBA LLC</span>
+      <span class="footer-sep">|</span>
+      <span class="footer-dim">Advisory &amp; Technology</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
