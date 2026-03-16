@@ -415,6 +415,95 @@ body {
 .role-chip:hover { border-color: var(--cyan); color: var(--white); }
 .role-chip i { color: var(--cyan); font-size: 0.8rem; }
 
+/* Profile photo */
+.profile-frame {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 32px;
+}
+.profile-img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(0,212,255,0.3);
+  filter: grayscale(20%) contrast(1.05);
+  transition: filter 0.4s, border-color 0.4s;
+}
+.profile-frame:hover .profile-img {
+  filter: grayscale(0%) contrast(1.1);
+  border-color: rgba(0,212,255,0.6);
+}
+.profile-ring {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,212,255,0.15);
+  animation: ring-spin 12s linear infinite;
+  z-index: 1;
+}
+.profile-ring::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 12px var(--cyan);
+}
+.ring-2 {
+  inset: -20px;
+  border-color: rgba(79,110,247,0.1);
+  animation-duration: 18s;
+  animation-direction: reverse;
+}
+.ring-2::before {
+  background: var(--purple);
+  box-shadow: 0 0 12px var(--purple);
+  width: 4px;
+  height: 4px;
+}
+@keyframes ring-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.profile-glow {
+  position: absolute;
+  inset: -24px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,212,255,0.08) 0%, transparent 70%);
+  z-index: 0;
+  animation: glow-pulse 4s ease-in-out infinite;
+}
+@keyframes glow-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.08); }
+}
+.profile-tag {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  border-radius: 100px;
+  background: var(--surface);
+  border: 1px solid rgba(0,212,255,0.2);
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--cyan);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
 /* Terminal card */
 .terminal-window {
   border-radius: 16px;
